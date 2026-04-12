@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rathore Construction</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 font-sans scroll-smooth">
+
+<!-- Navbar -->
+
+<nav class="bg-white shadow-md p-4 flex justify-between items-center sticky top-0 z-50">
+
+  <!-- Logo + Name -->
+
+  <div class="flex items-center gap-3">
+    <img src="./ChatGPT Image Apr 10, 2026, 10_29_00 PM.png" 
+         class="h-12 w-12 object-cover rounded-full">
+    <h1 class="text-xl font-bold">Rathore Construction</h1>
+  </div>
+
+  <!-- Menu -->
+
+  <div class="space-x-4 text-sm md:text-base">
+    <a href="#services" class="hover:text-yellow-500">Services</a>
+    <a href="#booking" class="hover:text-yellow-500">Booking</a>
+    <a href="#contact" class="hover:text-yellow-500">Contact</a>
+  </div>
+
+</nav>
+
+<!-- Hero -->
+
+<section class="flex flex-col md:flex-row items-center justify-between bg-black text-white p-8">
+
+  <div class="md:w-1/2">
+    <h2 class="text-4xl font-bold mb-3">Book JCB & Machines</h2>
+    <p class="mb-5 text-gray-300">Fast & Reliable Construction Services</p>
+    <a href="#booking" class="bg-yellow-400 hover:bg-yellow-500 text-black px-6 py-3 rounded font-bold transition">
+      Get Booking
+    </a>
+  </div>
+
+  <div class="md:w-1/2 mt-6 md:mt-0">
+    <img src="./jcb.jpeg" class="rounded-lg shadow-lg w-full">
+  </div>
+
+</section>
+
+<!-- About -->
+
+<section class="p-10 text-center bg-white">
+  <h2 class="text-3xl font-bold mb-4">About Us</h2>
+  <p class="max-w-2xl mx-auto text-gray-600">
+    Rathore Construction provides reliable JCB and machine services. 
+    We deliver fast service, affordable pricing, and professional work quality.
+  </p>
+</section>
+
+<!-- Services -->
+
+<section id="services" class="p-10 bg-gray-100">
+  <h2 class="text-3xl font-bold text-center mb-10">Our Machines</h2>
+
+  <div class="grid md:grid-cols-3 gap-8">
+
+```
+<div class="bg-white rounded-xl shadow-md hover:shadow-xl transition overflow-hidden">
+  <img src="./jcb.jpeg" class="w-full h-64 object-cover">
+  <div class="p-4 text-center">
+    <h3 class="font-bold text-lg">JCB</h3>
+    <p class="text-yellow-500">₹1200/hour</p>
+  </div>
+</div>
+
+
+
+<div class="bg-white rounded-xl shadow-md hover:shadow-xl transition overflow-hidden">
+  <img src="./WhatsApp Image 2026-04-11 at 00.18.45.jpeg" class="w-full h-64 object-cover">
+  <div class="p-4 text-center">
+    <h3 class="font-bold text-lg">JCB Breaker</h3>
+    <p class="text-yellow-500">₹2000/hour</p>
+  </div>
+</div>
+
+<div class="bg-white rounded-xl shadow-md hover:shadow-xl transition overflow-hidden">
+  <!-- <img src="./ChatGPT Image Apr 10, 2026, 10_29_00 PM.png" class="w-full h-64 object-cover"> -->
+  <!-- <div class="p-4 text-center"> -->
+    <!-- <h3 class="font-bold text-lg">In Meter</h3> -->
+    <!-- <p class="text-yellow-500">₹40/meter</p> -->
+  </div>
+</div>
+```
+
+  </div>
+</section>
+
+<!-- Booking -->
+
+<section id="booking" class="bg-white p-8 max-w-xl mx-auto rounded-xl shadow-md">
+  <h2 class="text-2xl font-bold mb-6 text-center">Book Machine</h2>
+
+  <form id="form" class="space-y-4">
+    <input id="name" placeholder="Name" class="w-full p-3 border rounded" required>
+    <input id="phone" placeholder="Phone" class="w-full p-3 border rounded" required>
+    <input id="location" placeholder="Location" class="w-full p-3 border rounded" required>
+
+```
+<select id="machine" class="w-full p-3 border rounded">
+  <option>JCB</option>
+  <option>JCB Breaker</option>
+  <option>Both</option>
+</select>
+
+<input type="date" id="date" class="w-full p-3 border rounded" required>
+
+<button class="w-full bg-yellow-400 hover:bg-yellow-500 text-black p-3 rounded font-bold transition">
+  Book Now
+</button>
+```
+
+  </form>
+</section>
+
+<!-- Video -->
+
+<section class="p-10 bg-black text-white text-center">
+  <h2 class="text-2xl font-bold mb-6 text-yellow-400">Our Work</h2>
+
+  <video autoplay muted loop controls class="mx-auto rounded-lg shadow-lg w-full md:w-[70%]">
+    <source src="./jcb.mp4" type="video/mp4">
+  </video>
+</section>
+
+<!-- Testimonials -->
+
+<section class="p-10 bg-white text-center">
+  <h2 class="text-2xl font-bold mb-6">Customer Reviews</h2>
+  <p class="mb-2">⭐ "Best service, very fast work!"</p>
+  <p>⭐ "Affordable price and good quality"</p>
+</section>
+
+<!-- Contact -->
+
+<section id="contact" class="p-10 bg-gray-200 text-center">
+  <h2 class="text-2xl font-bold mb-4">Contact Us</h2>
+  <p>📞 Phone: 9752264618</p>
+  <p>📍 Location: Madhya Pradesh</p>
+</section>
+
+<!-- WhatsApp -->
+
+<a href="https://wa.me/919752264618" target="_blank"
+class="fixed bottom-5 right-5 bg-green-500 hover:bg-green-600 text-white px-5 py-3 rounded-full shadow-lg">
+WhatsApp </a>
+
+<!-- Footer -->
+
+<footer class="bg-black text-white text-center p-4 mt-10">
+  Rathore Construction © 2026
+</footer>
+
+<!-- JS -->
+
+<script>
+document.getElementById("form").addEventListener("submit", function(e){
+  e.preventDefault();
+
+  let name = document.getElementById("name").value;
+  let phone = document.getElementById("phone").value;
+  let location = document.getElementById("location").value;
+  let machine = document.getElementById("machine").value;
+  let date = document.getElementById("date").value;
+
+  let msg = `Booking:%0AName:${name}%0APhone:${phone}%0ALocation:${location}%0AMachine:${machine}%0ADate:${date}`;
+
+  window.open(`https://wa.me/919752264618?text=${msg}`);
+});
+</script>
+
+</body>
+</html>
